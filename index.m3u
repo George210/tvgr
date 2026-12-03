@@ -1,32 +1,4 @@
-﻿#EXTM3U url-tvg="https://www.open-epg.com/files/greece1.xml.gz,https://iptv-epg.org/files/epg-gr.xml,https://ext.greektv.app/epg/epg.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_GR1.xml.gz"
-#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="ERT1.gr" ,ERT 1
-https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERT1/default/playlist.m3u8
-#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="EPT2.gr" ,ERT 2 Sport
-https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERT2/default/playlist.m3u8
-#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="ERT3.gr" ,ERT 3
-https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERT3/default/playlist.m3u8
-#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="ANT1.gr" ,ANT1
-https://mcdn.antennaplus.gr/live/media0/Ant1/HLS/Ant1.m3u8
-#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="STARChannel.gr" ,STAR
-https://livestar.siliconweb.com/starvod/star4/star4.m3u8
-#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="Alpha.gr" ,ALPHA
-https://alphatvlive.siliconweb.com/alphatvlive/live_abr/playlist.m3u8
-#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="OPENBEYOND.gr" ,OPEN Beyond
-https://liveopen.siliconweb.com/openTvLive/liveopen/playlist.m3u8
-#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="SKAI.gr" ,SKAI
-https://skai-live.siliconweb.com/media/cambria4/index.m3u8
-#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="MEGA.gr" ,MEGA
-https://pbs.github.io/test-streams/pbs/test-pattern-loop-fmp4/pbs-bars_muxed-avc-audio-gaps.m3u8
-#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="MakedoniaTV.gr" ,MAK TV
-https://mcdn.antennaplus.gr/live/media0/MAK/HLS/MAK.m3u8
-#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="ERTNEWS.gr" ,ERT News
-https://ertflix.ascdn.broadpeak.io/ertlive/ertnews/default/index.m3u8
-#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="ERTWorld.gr" ,ERT World
-https://ertflix.akamaized.net/ertlive/ertworld/default/playlist.m3u8
-#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="PIKSAT.gr" ,RIK Sat
-http://l3.cloudskep.com/cybcsat/abr/playlist.m3u8
-#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="BOYAH.gr" ,Vouli
-https://ertflix.akamaized.net/ertlive/vouli/default/playlist.m3u8
+﻿#EXTM3U url-tvg="https://www.open-epg.com/files/greece.xml.gz,https://iptv-epg.org/files/epg-gr.xml.gz,https://ext.greektv.app/epg/epg.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_GR1.xml.gz,https://free-epg.de/api/epg/rytec/gr.xml.gz"
 #EXTINF:-1 group-title="ΑΙΓΑΙΟ ΒΟΡΕΙΟ & ΑΝΑΤΟΛΙΚΟ" tvg-id="AEOLOS.gr" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-aeolos.png" ,AEOLOS
 https://cdn.istoikona.com/aeolostv/live/playlist.m3u8
 #EXTINF:-1 group-title="ΑΙΓΑΙΟ ΒΟΡΕΙΟ & ΑΝΑΤΟΛΙΚΟ" tvg-id="AletheiaTV.gr" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-alitheia-tv.jpg" ,ALITHEIA TV
@@ -57,7 +29,7 @@ https://ellastvmax.gotdns.com/freetv/madworldtv/index.m3u8
 http://cdn.smart-tv-data.com/mega/MegaCosmos/mpeg.2ts
 #EXTINF:-1 group-title="ΔΙΕΘΝΗ" ,STAR International
 https://livestar.siliconweb.com/starvod/star_int/star_int.m3u8
-#EXTINF:-1 group-title="ΔΥΤΙΚΗ ΕΛΛΑΔΑ" tvg-id="Achelous.gr" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-axeloos.jpg" ,ACHELOOS TV
+#EXTINF:-1 group-title="ΔΥΤΙΚΗ ΕΛΛΑΔΑ" tvg-id="Achelous.gr" tvg-name="axelwostv" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-axeloos.jpg" ,ACHELOOS TV
 https://acheloostv.streamings.gr/live/stream/index.m3u8
 #EXTINF:-1 group-title="ΔΥΤΙΚΗ ΕΛΛΑΔΑ" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-art-tv-4490.jpg" ,ART tv
 https://pbs.github.io/test-streams/pbs/test-pattern-loop-fmp4/pbs-bars_muxed-avc-audio-gaps.m3u8
@@ -81,6 +53,8 @@ https://pbs.github.io/test-streams/pbs/test-pattern-loop-fmp4/pbs-bars_muxed-avc
 https://pbs.github.io/test-streams/pbs/test-pattern-loop-fmp4/pbs-bars_muxed-avc-audio-gaps.m3u8
 #EXTINF:-1 group-title="ΔΩΔΕΚΑΝΗΣΑ & ΣΑΜΟΣ" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-tv-kosmos.png" ,tvKosmos
 https://gra1.crystalweb.net:1936/tvkosmos/tvkosmos/playlist.m3u8
+#EXTINF:-1 group-title="ΕΙΔΗΣΕΟΓΡΑΦΙΚΑ" tvg-id="CNN.gr" ,CNN Int Europe
+https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
 #EXTINF:-1 group-title="ΘΕΣΣΑΛΙΑ" tvg-id="ASTRATV.gr" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-astra.png" ,ASTRA
 https://pbs.github.io/test-streams/pbs/test-pattern-loop-fmp4/pbs-bars_muxed-avc-audio-gaps.m3u8
 #EXTINF:-1 group-title="ΘΕΣΣΑΛΙΑ" tvg-id="FORMediaTV.gr" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-form-media-tv.jpg" ,FORMedia TV
@@ -175,21 +149,49 @@ https://5c389faa13be3.streamlock.net:9553/onweb/live/playlist.m3u8
 https://livetv.streams.ovh:1936/paniktv/paniktv/playlist.m3u8
 #EXTINF:-1 group-title="ΜΟΥΣΙΚΑ" ,RED MUSIC
 https://fr.crystalweb.net:1936/redmusic/redmusic/playlist.m3u8
-#EXTINF:-1 group-title="ΠΑΓΚΥΠΡΙΑ" tvg-id="ALPHACYPRUS.cy" ,ALPHA CY
+#EXTINF:-1 group-title="ΠΑΓΚΥΠΡΙΑ" tvg-id="ALPHACYPRUS.cy" tvg-name="alphacy" ,ALPHA CY
 https://l4.cloudskep.com/alphacyp/acy/playlist.m3u8
-#EXTINF:-1 group-title="ΠΑΓΚΥΠΡΙΑ" tvg-id="ANT1.cy" ,ANT1 CY
+#EXTINF:-1 group-title="ΠΑΓΚΥΠΡΙΑ" tvg-id="ANT1.cy" tvg-name="ant1cy" ,ANT1 CY
 http://l2.cloudskep.com/ant1cm2/abr/playlist.m3u8
-#EXTINF:-1 group-title="ΠΑΓΚΥΠΡΙΑ" tvg-id="OMEGA.cy" ,Omega CY
+#EXTINF:-1 group-title="ΠΑΓΚΥΠΡΙΑ" tvg-id="OMEGA.cy" tvg-name="omega" ,Omega CY
 https://l1.cloudskep.com/omegatv/omcy/playlist.m3u8
-#EXTINF:-1 group-title="ΠΑΓΚΥΠΡΙΑ" tvg-id="SigmaTV.cy" ,Sigma CY
+#EXTINF:-1 group-title="ΠΑΓΚΥΠΡΙΑ" tvg-id="SigmaTV.cy" tvg-name="sigma" ,Sigma CY
 https://ottstream.iptv.prime-tel.net/streaming-web/SigmaLive/playlist.m3u8
 #EXTINF:-1 group-title="ΠΑΓΚΥΠΡΙΑ" ,Vergiva TV CY
 http://verginanews.gr:8080/hls_live/stream2.m3u8
+#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="ERT1.gr" tvg-name="ert1" ,ERT 1
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERT1/default/playlist.m3u8
+#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="EPT2.gr" tvg-name="ert2" ,ERT 2 Sport
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERT2/default/playlist.m3u8
+#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="ERT3.gr" tvg-name="ert3" ,ERT 3
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERT3/default/playlist.m3u8
+#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="ANT1.gr" ,ANT1
+https://mcdn.antennaplus.gr/live/media0/Ant1/HLS/Ant1.m3u8
+#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="STARChannel.gr" ,STAR
+https://livestar.siliconweb.com/starvod/star4/star4.m3u8
+#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="Alpha.gr" ,ALPHA
+https://alphatvlive.siliconweb.com/alphatvlive/live_abr/playlist.m3u8
+#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="OPENBEYOND.gr" ,OPEN Beyond
+https://liveopen.siliconweb.com/openTvLive/liveopen/playlist.m3u8
+#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="SKAI.gr" ,SKAI
+https://skai-live.siliconweb.com/media/cambria4/index.m3u8
+#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="MEGA.gr" ,MEGA
+https://pbs.github.io/test-streams/pbs/test-pattern-loop-fmp4/pbs-bars_muxed-avc-audio-gaps.m3u8
+#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="MakedoniaTV.gr" ,MAK TV
+https://mcdn.antennaplus.gr/live/media0/MAK/HLS/MAK.m3u8
+#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="ERTNEWS.gr" ,ERT News
+https://ertflix.ascdn.broadpeak.io/ertlive/ertnews/default/index.m3u8
+#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="ERTWorld.gr" ,ERT World
+https://ertflix.akamaized.net/ertlive/ertworld/default/playlist.m3u8
+#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="PIKSAT.gr" ,RIK Sat
+http://l3.cloudskep.com/cybcsat/abr/playlist.m3u8
+#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="BOYAH.gr" ,Vouli
+https://ertflix.akamaized.net/ertlive/vouli/default/playlist.m3u8
 #EXTINF:-1 group-title="ΠΕΛΟΠΟΝΝΗΣΟΣ" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-art-4490.jpg" ,ART TV
 https://pbs.github.io/test-streams/pbs/test-pattern-loop-fmp4/pbs-bars_muxed-avc-audio-gaps.m3u8
 #EXTINF:-1 group-title="ΠΕΛΟΠΟΝΝΗΣΟΣ" tvg-id="BEST.gr" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-best.png" ,BEST
 https://besttv.siliconweb.com/bestTV/live_abr/playlist.m3u8
-#EXTINF:-1 group-title="ΠΕΛΟΠΟΝΝΗΣΟΣ" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-ilektra.png" ,Ilektra
+#EXTINF:-1 group-title="ΠΕΛΟΠΟΝΝΗΣΟΣ" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-ilektra.png" ,ILEKTRA
 https://stream.gia.tv/giatv/giatv-hlektratv/hlektratv/playlist.m3u8
 #EXTINF:-1 group-title="ΠΕΛΟΠΟΝΝΗΣΟΣ" tvg-id="IonianTV.gr" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-ionian.png" ,IONIAN TV
 https://stream.ioniantv.gr/ionian/live_abr/playlist.m3u8
