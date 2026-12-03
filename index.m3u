@@ -21,6 +21,8 @@ https://itv.streams.ovh/ALEERT/ALEERT/playlist.m3u8
 http://atticatv.siliconweb.com/atticatv/atticaliveabr/playlist.m3u8
 #EXTINF:-1 group-title="ΑΤΤΙΚΗ" tvg-id="BlueSky.gr" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-blue-sky.jpg" ,BLUE SKIY
 https://cdn5.smart-tv-data.com/bluesky/bluesky-live/playlist.m3u8
+#EXTINF:-1 group-title="ΑΤΤΙΚΗ" tvg-id="EXTRA.gr" tvg-name="extrachannel" ,EXTRA
+http://62.1.176.18:8888/extra/index.m3u8
 #EXTINF:-1 group-title="ΑΤΤΙΚΗ" tvg-id="HIGHTV.gr" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-hight-tv.png" ,HIGH
 http://live.streams.ovh:1935/hightv/hightv/playlist.m3u8
 #EXTINF:-1 group-title="ΑΤΤΙΚΗ" tvg-id="Kontra.gr" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-kontra.jpg" ,KONTRA
@@ -59,6 +61,8 @@ https://pbs.github.io/test-streams/pbs/test-pattern-loop-fmp4/pbs-bars_muxed-avc
 https://pbs.github.io/test-streams/pbs/test-pattern-loop-fmp4/pbs-bars_muxed-avc-audio-gaps.m3u8
 #EXTINF:-1 group-title="ΔΩΔΕΚΑΝΗΣΑ & ΣΑΜΟΣ" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-tv-kosmos.png" ,tvKosmos
 https://gra1.crystalweb.net:1936/tvkosmos/tvkosmos/playlist.m3u8
+#EXTINF:-1 group-title="ΕΙΔΗΣΕΟΓΡΑΦΙΚΑ" tvg-id="AlJazeera.gr" tvg-name="Al Jazeera" ,Al Jazeera EN
+https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
 #EXTINF:-1 group-title="ΕΙΔΗΣΕΟΓΡΑΦΙΚΑ" tvg-id="CNN.gr" ,CNN Int Europe
 https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
 #EXTINF:-1 group-title="ΕΙΔΗΣΕΟΓΡΑΦΙΚΑ" tvg-id="EuronewsGreek.gr" tvg-name="Euronews Greek" ,EURONEWS GREECE
@@ -161,6 +165,8 @@ https://fr.crystalweb.net:1936/redmusic/redmusic/playlist.m3u8
 https://l4.cloudskep.com/alphacyp/acy/playlist.m3u8
 #EXTINF:-1 group-title="ΠΑΓΚΥΠΡΙΑ" tvg-id="ANT1.cy" tvg-name="ant1cy" ,ANT1 CY
 http://l2.cloudskep.com/ant1cm2/abr/playlist.m3u8
+#EXTINF:-1 group-title="ΠΑΓΚΥΠΡΙΑ" tvg-id="ERT.COSMOS.gr" ,ERT Cosmos CY
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos_Cyprus/default/index.mpd
 #EXTINF:-1 group-title="ΠΑΓΚΥΠΡΙΑ" tvg-id="OMEGA.cy" tvg-name="omega" ,Omega CY
 https://l1.cloudskep.com/omegatv/omcy/playlist.m3u8
 #EXTINF:-1 group-title="ΠΑΓΚΥΠΡΙΑ" tvg-id="SigmaTV.cy" tvg-name="sigma" ,Sigma CY
@@ -177,10 +183,10 @@ https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERT1/default/playlist.m3u8
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERT2/default/playlist.m3u8
 #EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="ERT3.gr" tvg-name="ert3" ,ERT 3
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERT3/default/playlist.m3u8
-#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="ERTNEWS.gr" ,ERT News
-https://ertflix.ascdn.broadpeak.io/ertlive/ertnews/default/index.m3u8
-#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="ERTWorld.gr" ,ERT World
-https://ertflix.akamaized.net/ertlive/ertworld/default/playlist.m3u8
+#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="ERTWorld.gr" ,ERT Cosmos
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos/default/index.m3u8
+#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="ERTNEWS.gr" tvg-name="ertnews" tvg-logo="https://www.ertnews.gr/wp-content/uploads/2025/09/cropped-ertnews-logo-favicon-512x512-1-192x192.png" ,ERT News
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews/default/index.m3u8
 #EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="MakedoniaTV.gr" ,MAK TV
 https://mcdn.antennaplus.gr/live/media0/MAK/HLS/MAK.m3u8
 #EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="MEGA.gr" ,MEGA
@@ -219,3 +225,7 @@ https://pbs.github.io/test-streams/pbs/test-pattern-loop-fmp4/pbs-bars_muxed-avc
 https://neon.streams.gr:8081/epsilontv/index.m3u8
 #EXTINF:-1 group-title="ΣΤΕΡΕΑ ΕΛΛΑΔΑ" tvg-id="StarKentrikSEllDas.gr" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-star-kentrikis-elladas.png" ,Star K.E.
 http://telmaco-cdn.akamaized.net/starcgr/default/index.m3u8
+#EXTINF:-1 group-title="ΨΥΧΑΓΩΓΙΚΑ" tvg-id="ANT1Comedy.gr" tvg-name="Ant1 Comedy" tvg-logo="https://antenna-ott.brightcove.services/static/uploads/b740e876-6d23-4c34-a190-33ae6ff23d2a" ,ANT1 COMEDY
+https://lcdn.antennaplus.gr/r2921141ed585493580aba05cf37a76cb/eu-central-1/6415884360001/playlist.m3u8
+#EXTINF:-1 group-title="ΨΥΧΑΓΩΓΙΚΑ" tvg-id="ANT1Drama.gr" tvg-name="Ant1 Drama" tvg-logo="https://antenna-ott.brightcove.services/static/uploads/6cab14d5-abc9-4b61-be06-2c1f4977b726" ,ANT1 DRAMA
+https://lcdn.antennaplus.gr/r123fc9b6eb1b493fa0ac71004f572652/eu-central-1/6415884360001/playlist.m3u8
