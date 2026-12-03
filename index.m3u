@@ -1,4 +1,6 @@
 ﻿#EXTM3U url-tvg="https://www.open-epg.com/files/greece.xml.gz,https://iptv-epg.org/files/epg-gr.xml.gz,https://ext.greektv.app/epg/epg.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_GR1.xml.gz,https://free-epg.de/api/epg/rytec/gr.xml.gz"
+#EXTINF:-1 group-title="LIFE STYLE" tvg-logo="https://destinationgreece.tv/wp-content/uploads/2024/04/dastination-greece-blue-blue.png" ,Destination Greece Tv
+https://2-fss-1.streamhoster.com/pl_148/amlst:203374-5434856/playlist.m3u8
 #EXTINF:-1 group-title="ΑΘΛΗΤΙΚΑ" tvg-id="ertsports2" tvg-name="ERT.SPORTS.1.LIVE.gr" ,ERT SPORTS 1
 https://ertflix.akamaized.net/ertlive/ertsports1/clrdef24724a/index.m3u8
 #EXTINF:-1 group-title="ΑΘΛΗΤΙΚΑ" tvg-id="ertsports2" ,ERT SPORTS 2
@@ -77,6 +79,8 @@ https://pbs.github.io/test-streams/pbs/test-pattern-loop-fmp4/pbs-bars_muxed-avc
 http://127.0.0.1:88/https://www.twitch.tv/astratv2021
 #EXTINF:-1 group-title="ΘΕΣΣΑΛΙΑ" tvg-id="TRT.gr" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-trt.jpg" ,TRT
 https://av.hellasnet.tv/rst/trt/index.m3u8
+#EXTINF:-1 group-title="ΚΙΝΗΜΑΤΟΓΡΑΦΙΚΑ" ,CINEMA CLASSICS
+https://tv.mediacp.eu:8081/cinemaclassics/playlist.m3u8
 #EXTINF:-1 group-title="ΚΡΗΤΗ" tvg-id="TVCRETA.gr" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-creta-tv.png" ,CRETA TV
 http://live.streams.ovh:1935/tvcreta/tvcreta/playlist.m3u8
 #EXTINF:-1 group-title="ΚΡΗΤΗ" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-kriti1.png" ,Kriti 1
