@@ -226,6 +226,6 @@ https://neon.streams.gr:8081/epsilontv/index.m3u8
 #EXTINF:-1 group-title="ΣΤΕΡΕΑ ΕΛΛΑΔΑ" tvg-id="StarKentrikSEllDas.gr" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-star-kentrikis-elladas.png" ,Star K.E.
 http://telmaco-cdn.akamaized.net/starcgr/default/index.m3u8
 #EXTINF:-1 group-title="ΨΥΧΑΓΩΓΙΚΑ" tvg-id="ANT1Comedy.gr" tvg-name="Ant1 Comedy" tvg-logo="https://antenna-ott.brightcove.services/static/uploads/b740e876-6d23-4c34-a190-33ae6ff23d2a" ,ANT1 COMEDY
-https://lcdn.antennaplus.gr/r2921141ed585493580aba05cf37a76cb/eu-central-1/6415884360001/playlist.m3u8
+https://mcdn.antennaplus.gr/live/media0/Comedy/HLS/Comedy.m3u8
 #EXTINF:-1 group-title="ΨΥΧΑΓΩΓΙΚΑ" tvg-id="ANT1Drama.gr" tvg-name="Ant1 Drama" tvg-logo="https://antenna-ott.brightcove.services/static/uploads/6cab14d5-abc9-4b61-be06-2c1f4977b726" ,ANT1 DRAMA
-https://lcdn.antennaplus.gr/r123fc9b6eb1b493fa0ac71004f572652/eu-central-1/6415884360001/playlist.m3u8
+https://mcdn.antennaplus.gr/live/media0/Drama/HLS/Drama.m3u8
