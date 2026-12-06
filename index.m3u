@@ -257,3 +257,23 @@ http://telmaco-cdn.akamaized.net/starcgr/default/index.m3u8
 https://mcdn.antennaplus.gr/live/media0/Comedy/HLS/Comedy.m3u8
 #EXTINF:-1 group-title="ΨΥΧΑΓΩΓΙΚΑ" tvg-id="ANT1Drama.gr" tvg-name="Ant1 Drama" tvg-logo="https://antenna-ott.brightcove.services/static/uploads/6cab14d5-abc9-4b61-be06-2c1f4977b726" ,ANT1 DRAMA
 https://mcdn.antennaplus.gr/live/media0/Drama/HLS/Drama.m3u8
+#EXTINF:-1 group-title="Hellas Sat" ,ERT 1
+http://192.168.100.225:8001/1:0:1:28:2:212C:1860000:0:0:0:
+#EXTINF:-1 group-title="Hellas Sat" ,ERT 2Sport
+http://192.168.100.225:8001/1:0:1:1:1:212C:1860000:0:0:0:
+#EXTINF:-1 group-title="Hellas Sat" ,ERT 3
+http://192.168.100.225:8001/1:0:1:2:1:212C:1860000:0:0:0:
+#EXTINF:-1 group-title="Hellas Sat" ,ANT1
+http://192.168.100.225:8001/1:0:1:514:65:212C:1860000:0:0:0:
+#EXTINF:-1 group-title="Hellas Sat" ,STAR
+http://192.168.100.225:8001/1:0:1:5DC:67:212C:1860000:0:0:0:
+#EXTINF:-1 group-title="Hellas Sat" ,ALPHA
+http://192.168.100.225:8001/1:0:1:44C:65:212C:1860000:0:0:0:
+#EXTINF:0 group-title="Hellas Sat" ,OPEN Beyond
+http://192.168.100.225:8001/1:0:1:578:65:212C:1860000:0:0:0:
+#EXTINF:0 group-title="Hellas Sat" ,SKAI
+http://192.168.100.225:8001/1:0:1:4B0:65:212C:1860000:0:0:0:
+#EXTINF:0 group-title="Hellas Sat" ,MEGA
+http://192.168.100.225:8001/1:0:1:640:67:212C:1860000:0:0:0:
+#EXTINF:0 group-title="Hellas Sat" ,MAK TV
+http://192.168.100.225:8001/1:0:1:6A4:67:212C:1860000:0:0:0:
