@@ -191,7 +191,7 @@ https://fr.crystalweb.net:1936/redmusic/redmusic/playlist.m3u8
 https://l4.cloudskep.com/alphacyp/acy/playlist.m3u8
 #EXTINF:-1 group-title="ΠΑΓΚΥΠΡΙΑ" tvg-id="ANT1.cy" tvg-name="ant1cy" ,ANT1 CY
 http://l2.cloudskep.com/ant1cm2/abr/playlist.m3u8
-#EXTINF:-1 group-title="ΠΑΓΚΥΠΡΙΑ" tvg-id="ERT.COSMOS.gr" ,ERT Cosmos CY
+#EXTINF:-1 group-title="ΠΑΓΚΥΠΡΙΑ" tvg-id="ERT.COSMOS.gr" tvg-logo="https://i.ibb.co/gLGVHcy6/ERT-COSMOS-CY.jpg" ,ERT Cosmos CY
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos_Cyprus/default/index.mpd
 #EXTINF:-1 group-title="ΠΑΓΚΥΠΡΙΑ" tvg-id="OMEGA.cy" tvg-name="omega" ,Omega CY
 https://l1.cloudskep.com/omegatv/omcy/playlist.m3u8
@@ -199,31 +199,33 @@ https://l1.cloudskep.com/omegatv/omcy/playlist.m3u8
 https://ottstream.iptv.prime-tel.net/streaming-web/SigmaLive/playlist.m3u8
 #EXTINF:-1 group-title="ΠΑΓΚΥΠΡΙΑ" ,Vergiva TV CY
 http://verginanews.gr:8080/hls_live/stream2.m3u8
-#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="Alpha.gr" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-alpha-tv.png" ,ALPHA
+#EXTINF:-1 group-title="ΠΑΙΔΙΚΑ" tvg-logo="https://i.ibb.co/Vcd5qhP4/ERT-KIDS.jpg" ,ERT Kids
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTKids/default/index.mpd
+#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="Alpha.gr" tvg-chno="06" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-alpha-tv.png" ,ALPHA
 https://alphatvlive.siliconweb.com/alphatvlive/live_abr/playlist.m3u8
-#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="ANT1.gr" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-ant1.png" ,ANT1
+#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="ANT1.gr" tvg-chno="04" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-ant1.png" ,ANT1
 https://mcdn.antennaplus.gr/live/media0/Ant1/HLS/Ant1.m3u8
-#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="ERT1.gr" tvg-name="ert1" ,ERT 1
+#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="ERT1.gr" tvg-name="ert1" tvg-chno="01" ,ERT 1
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERT1/default/playlist.m3u8
-#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="EPT2.gr" tvg-name="ert2" ,ERT 2 Sport
+#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="EPT2.gr" tvg-name="ert2" tvg-chno="02" ,ERT 2 Sport
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERT2/default/playlist.m3u8
-#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="ERT3.gr" tvg-name="ert3" ,ERT 3
+#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="ERT3.gr" tvg-name="ert3" tvg-chno="03" ,ERT 3
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERT3/default/playlist.m3u8
-#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="ERTWorld.gr" ,ERT Cosmos
+#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="ERTWorld.gr" tvg-logo="https://i.ibb.co/9HDG1MKn/ERT-COSMOS.jpg" ,ERT Cosmos
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos/default/index.m3u8
 #EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="ERTNEWS.gr" tvg-name="ertnews" tvg-logo="https://www.ertnews.gr/wp-content/uploads/2025/09/cropped-ertnews-logo-favicon-512x512-1-192x192.png" ,ERT News
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews/default/index.m3u8
-#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="MakedoniaTV.gr" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-makedonia-tv.png" ,MAK TV
+#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="MakedoniaTV.gr" tvg-chno="10" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-makedonia-tv.png" ,MAK TV
 https://mcdn.antennaplus.gr/live/media0/MAK/HLS/MAK.m3u8
-#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="MEGA.gr" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-mega.jpg" ,MEGA
+#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="MEGA.gr" tvg-chno="09" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-mega.jpg" ,MEGA
 https://pbs.github.io/test-streams/pbs/test-pattern-loop-fmp4/pbs-bars_muxed-avc-audio-gaps.m3u8
-#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="OPENBEYOND.gr" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-open.jpg" ,OPEN Beyond
+#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="OPENBEYOND.gr" tvg-chno="07" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-open.jpg" ,OPEN Beyond
 https://liveopen.siliconweb.com/openTvLive/liveopen/playlist.m3u8
 #EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="PIKSAT.gr" ,RIK Sat
 http://l3.cloudskep.com/cybcsat/abr/playlist.m3u8
-#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="SKAI.gr" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-skai.jpg" ,SKAI
+#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="SKAI.gr" tvg-chno="08" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-skai.jpg" ,SKAI
 https://skai-live.siliconweb.com/media/cambria4/index.m3u8
-#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="STARChannel.gr" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-star.jpg" ,STAR
+#EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="STARChannel.gr" tvg-chno="05" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-star.jpg" ,STAR
 https://livestar.siliconweb.com/starvod/star4/star4.m3u8
 #EXTINF:-1 group-title="ΠΑΝΕΛΛΑΔΙΚΑ" tvg-id="BOYAH.gr" ,Vouli
 https://ertflix.akamaized.net/ertlive/vouli/default/playlist.m3u8
