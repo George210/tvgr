@@ -2,11 +2,11 @@
 #EXTINF:-1 group-title="HELLAS SAT" ,4e
 http://geonet-01.mooo.com:9999/1:0:1:3F4:A:A:1860000:0:0:0:
 #EXTINF:-1 group-title="HELLAS SAT" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-alpha-tv.png" ,ALPHA
-http://geonet-01.mooo.com:9999/1:0:1:3F4:A:A:1860000:0:0:0:225:8001/1:0:1:44C:65:212C:1860000:0:0:0:
+http://geonet-01.mooo.com:9999/1:0:1:44C:65:212C:1860000:0:0:0:
 #EXTINF:-1 group-title="HELLAS SAT" ,ALPHA CY
-http://geonet-01.mooo.com:9999/1:0:1:3F4:A:A:1860000:0:0:0::8001/1:0:1:1:1:20C4:1860000:0:0:0:
+http://geonet-01.mooo.com:9999/1:0:1:1:1:20C4:1860000:0:0:0:
 #EXTINF:-1 group-title="HELLAS SAT" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-ant1.png" ,ANT1
-http://geonet-01.mooo.com:9999/1:0:1:3F4:A:A:1860000:0:0:0::8001/1:0:1:514:65:212C:1860000:0:0:0:
+http://geonet-01.mooo.com:9999/1:0:1:514:65:212C:1860000:0:0:0:
 #EXTINF:-1 group-title="HELLAS SAT" ,ANT1 CY
 http://geonet-01.mooo.com:9999/1:0:19:2:1:20C4:1860000:0:0:0:
 #EXTINF:-1 group-title="HELLAS SAT" ,CAPITAL CY
