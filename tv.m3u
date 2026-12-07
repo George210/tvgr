@@ -1,54 +1,54 @@
 ﻿#EXTM3U url-tvg="https://www.open-epg.com/files/greece.xml.gz,https://iptv-epg.org/files/epg-gr.xml.gz,https://ext.greektv.app/epg/epg.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_GR1.xml.gz,https://free-epg.de/api/epg/rytec/gr.xml.gz"
-#EXTINF:-1 group-title="Hellas Sat" ,4e
-http://192.168.100.225:8001/1:0:1:3F4:A:A:1860000:0:0:0:
-#EXTINF:-1 group-title="Hellas Sat" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-alpha-tv.png" ,ALPHA
-http://192.168.100.225:8001/1:0:1:44C:65:212C:1860000:0:0:0:
-#EXTINF:-1 group-title="Hellas Sat" ,ALPHA CY
-http://192.168.100.225:8001/1:0:1:1:1:20C4:1860000:0:0:0:
-#EXTINF:-1 group-title="Hellas Sat" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-ant1.png" ,ANT1
-http://192.168.100.225:8001/1:0:1:514:65:212C:1860000:0:0:0:
-#EXTINF:-1 group-title="Hellas Sat" ,ANT1 CY
-http://192.168.100.225:8001/1:0:19:2:1:20C4:1860000:0:0:0:
-#EXTINF:-1 group-title="Hellas Sat" ,CAPITAL CY
-http://192.168.100.225:8001/1:0:19:5:1:20C4:1860000:0:0:0:
-#EXTINF:-1 group-title="Hellas Sat" tvg-logo="https://i.ibb.co/5XmNF8MM/ert1-512.png" ,ERT 1
-http://192.168.100.225:8001/1:0:1:28:2:212C:1860000:0:0:0:
-#EXTINF:-1 group-title="Hellas Sat" tvg-logo="https://i.ibb.co/qF3vyzH8/ert2-spor-512.png" ,ERT 2 Sport
-http://192.168.100.225:8001/1:0:1:1:1:212C:1860000:0:0:0:
-#EXTINF:-1 group-title="Hellas Sat" tvg-logo="https://i.ibb.co/1GYPrSz9/ert3-512.png" ,ERT 3
-http://192.168.100.225:8001/1:0:1:2:1:212C:1860000:0:0:0:
-#EXTINF:-1 group-title="Hellas Sat" ,ERT Cosmos
-http://192.168.100.225:8001/1:0:1:6:1:212C:1860000:0:0:0:
-#EXTINF:-1 group-title="Hellas Sat" ,ERT News
-http://192.168.100.225:8001/1:0:1:29:2:212C:1860000:0:0:0:
-#EXTINF:-1 group-title="Hellas Sat" ,ERT World
-http://192.168.100.225:8001/1:0:1:161:A:A:1860000:0:0:0:
-#EXTINF:-1 group-title="Hellas Sat" ,EXTRA CY
-http://192.168.100.225:8001/1:0:1:B:1:20C4:1860000:0:0:0:
-#EXTINF:-1 group-title="Hellas Sat" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-makedonia-tv.png" ,MAK TV
-http://192.168.100.225:8001/1:0:1:6A4:67:212C:1860000:0:0:0:
-#EXTINF:-1 group-title="Hellas Sat" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-mega.jpg" ,MEGA
-http://192.168.100.225:8001/1:0:1:640:67:212C:1860000:0:0:0:
-#EXTINF:-1 group-title="Hellas Sat" ,OMEGA CY
-http://192.168.100.225:8001/1:0:19:3:1:20C4:1860000:0:0:0:
-#EXTINF:-1 group-title="Hellas Sat" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-open.jpg" ,OPEN Beyond
-http://192.168.100.225:8001/1:0:1:578:65:212C:1860000:0:0:0:
-#EXTINF:-1 group-title="Hellas Sat" ,PLUS CY
-http://192.168.100.225:8001/1:0:19:C:2:20C4:1860000:0:0:0:
-#EXTINF:-1 group-title="Hellas Sat" ,RIK
-http://192.168.100.225:8001/1:0:1:4:1:212C:1860000:0:0:0:
-#EXTINF:-1 group-title="Hellas Sat" ,RIK Sat
-http://192.168.100.225:8001/1:0:1:1:A:A:1860000:0:0:0:
-#EXTINF:-1 group-title="Hellas Sat" ,SIGMA CY
-http://192.168.100.225:8001/1:0:1:4:1:20C4:1860000:0:0:0:
-#EXTINF:-1 group-title="Hellas Sat" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-skai.jpg" ,SKAI
-http://192.168.100.225:8001/1:0:1:4B0:65:212C:1860000:0:0:0:
-#EXTINF:-1 group-title="Hellas Sat" ,SMILE CY
-http://192.168.100.225:8001/1:0:1:D:2:20C4:1860000:0:0:0:
-#EXTINF:-1 group-title="Hellas Sat" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-star.jpg" ,STAR
-http://192.168.100.225:8001/1:0:1:5DC:67:212C:1860000:0:0:0:
-#EXTINF:-1 group-title="Hellas Sat" ,VERGINA CY
-http://192.168.100.225:8001/1:0:19:E:2:20C4:1860000:0:0:0:
+#EXTINF:-1 group-title="HELLAS SAT" ,4e
+http://geonet-01.mooo.com:9999/1:0:1:3F4:A:A:1860000:0:0:0:
+#EXTINF:-1 group-title="HELLAS SAT" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-alpha-tv.png" ,ALPHA
+http://geonet-01.mooo.com:9999/1:0:1:3F4:A:A:1860000:0:0:0:225:8001/1:0:1:44C:65:212C:1860000:0:0:0:
+#EXTINF:-1 group-title="HELLAS SAT" ,ALPHA CY
+http://geonet-01.mooo.com:9999/1:0:1:3F4:A:A:1860000:0:0:0::8001/1:0:1:1:1:20C4:1860000:0:0:0:
+#EXTINF:-1 group-title="HELLAS SAT" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-ant1.png" ,ANT1
+http://geonet-01.mooo.com:9999/1:0:1:3F4:A:A:1860000:0:0:0::8001/1:0:1:514:65:212C:1860000:0:0:0:
+#EXTINF:-1 group-title="HELLAS SAT" ,ANT1 CY
+http://geonet-01.mooo.com:9999/1:0:19:2:1:20C4:1860000:0:0:0:
+#EXTINF:-1 group-title="HELLAS SAT" ,CAPITAL CY
+http://geonet-01.mooo.com:9999/1:0:19:5:1:20C4:1860000:0:0:0:
+#EXTINF:-1 group-title="HELLAS SAT" tvg-logo="https://i.ibb.co/5XmNF8MM/ert1-512.png" ,ERT 1
+http://geonet-01.mooo.com:9999/1:0:1:28:2:212C:1860000:0:0:0:
+#EXTINF:-1 group-title="HELLAS SAT" tvg-logo="https://i.ibb.co/qF3vyzH8/ert2-spor-512.png" ,ERT 2 Sport
+http://geonet-01.mooo.com:9999/1:0:1:1:1:212C:1860000:0:0:0:
+#EXTINF:-1 group-title="HELLAS SAT" tvg-logo="https://i.ibb.co/1GYPrSz9/ert3-512.png" ,ERT 3
+http://geonet-01.mooo.com:9999/1:0:1:2:1:212C:1860000:0:0:0:
+#EXTINF:-1 group-title="HELLAS SAT" ,ERT Cosmos
+http://geonet-01.mooo.com:9999/1:0:1:6:1:212C:1860000:0:0:0:
+#EXTINF:-1 group-title="HELLAS SAT" ,ERT News
+http://geonet-01.mooo.com:9999/1:0:1:29:2:212C:1860000:0:0:0:
+#EXTINF:-1 group-title="HELLAS SAT" ,ERT World
+http://geonet-01.mooo.com:9999/1:0:1:161:A:A:1860000:0:0:0:
+#EXTINF:-1 group-title="HELLAS SAT" ,EXTRA CY
+http://geonet-01.mooo.com:9999/1:0:1:B:1:20C4:1860000:0:0:0:
+#EXTINF:-1 group-title="HELLAS SAT" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-makedonia-tv.png" ,MAK TV
+http://geonet-01.mooo.com:9999/1:0:1:6A4:67:212C:1860000:0:0:0:
+#EXTINF:-1 group-title="HELLAS SAT" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-mega.jpg" ,MEGA
+http://geonet-01.mooo.com:9999/1:0:1:640:67:212C:1860000:0:0:0:
+#EXTINF:-1 group-title="HELLAS SAT" ,OMEGA CY
+http://geonet-01.mooo.com:9999/1:0:19:3:1:20C4:1860000:0:0:0:
+#EXTINF:-1 group-title="HELLAS SAT" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-open.jpg" ,OPEN Beyond
+http://geonet-01.mooo.com:9999/1:0:1:578:65:212C:1860000:0:0:0:
+#EXTINF:-1 group-title="HELLAS SAT" ,PLUS CY
+http://geonet-01.mooo.com:9999/1:0:19:C:2:20C4:1860000:0:0:0:
+#EXTINF:-1 group-title="HELLAS SAT" ,RIK
+http://geonet-01.mooo.com:9999/1:0:1:4:1:212C:1860000:0:0:0:
+#EXTINF:-1 group-title="HELLAS SAT" ,RIK Sat
+http://geonet-01.mooo.com:9999/1:0:1:1:A:A:1860000:0:0:0:
+#EXTINF:-1 group-title="HELLAS SAT" ,SIGMA CY
+http://geonet-01.mooo.com:9999/1:0:1:4:1:20C4:1860000:0:0:0:
+#EXTINF:-1 group-title="HELLAS SAT" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-skai.jpg" ,SKAI
+http://geonet-01.mooo.com:9999/1:0:1:4B0:65:212C:1860000:0:0:0:
+#EXTINF:-1 group-title="HELLAS SAT" ,SMILE CY
+http://geonet-01.mooo.com:9999/1:0:1:D:2:20C4:1860000:0:0:0:
+#EXTINF:-1 group-title="HELLAS SAT" tvg-logo="https://www.digea.gr/sites/default/files/epg-logos/new/logo-star.jpg" ,STAR
+http://geonet-01.mooo.com:9999/1:0:1:5DC:67:212C:1860000:0:0:0:
+#EXTINF:-1 group-title="HELLAS SAT" ,VERGINA CY
+http://geonet-01.mooo.com:9999/1:0:19:E:2:20C4:1860000:0:0:0:
 #EXTINF:-1 group-title="LIFE STYLE" tvg-logo="https://destinationgreece.tv/wp-content/uploads/2024/04/dastination-greece-blue-blue.png" ,Destination Greece Tv
 https://2-fss-1.streamhoster.com/pl_148/amlst:203374-5434856/playlist.m3u8
 #EXTINF:-1 group-title="ΑΘΛΗΤΙΚΑ" tvg-id="ertsports2" tvg-name="ERT.SPORTS.1.LIVE.gr" tvg-logo="https://i.ibb.co/JW77GSRm/ERTSPORTS1.jpg" ,ERT SPORTS 1
